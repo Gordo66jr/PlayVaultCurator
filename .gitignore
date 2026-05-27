@@ -1,0 +1,19 @@
+# macOS
+.DS_Store
+__MACOSX/
+._*
+
+# IntelliJ / IDE
+.idea/
+*.iml
+out/
+
+# Java / Maven
+target/
+*.class
+
+# Logs
+*.log
+
+# Local/private config
+.env

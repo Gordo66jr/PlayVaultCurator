@@ -1,0 +1,22 @@
+/* Vertical ScrollBar */
+.scroll-bar:vertical {
+    -fx-background-color: transparent;
+    -fx-padding: 0;
+}
+
+.scroll-bar:vertical .thumb {
+    -fx-background-color: #BB86FC; /* Vibrant Purple */
+    -fx-background-radius: 5;
+    -fx-border-radius: 5;
+}
+
+.scroll-bar:vertical .track {
+    -fx-background-color: transparent;
+}
+
+/* Horizontal ScrollBar (hidden) */
+.scroll-bar:horizontal {
+    -fx-opacity: 0;          /* Make it invisible */
+    -fx-pref-height: 0px;     /* Remove its height */
+    -fx-padding: 0;
+}
